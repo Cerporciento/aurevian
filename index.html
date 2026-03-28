@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Aurevian LLC | Blockchain Education & Digital Learning</title>
+
+  <meta name="description" content="Aurevian LLC provides educational services, digital learning materials, research-based content, and structured online training focused on blockchain technology and digital innovation." />
+  <meta name="author" content="Aurevian LLC" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Aurevian LLC | Blockchain Education & Digital Learning" />
+  <meta property="og:description" content="Educational services, digital learning materials, and structured online training focused on blockchain technology." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aurevian LLC | Blockchain Education & Digital Learning" />
+  <meta name="twitter:description" content="Educational services and structured digital learning programs focused on blockchain technology." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter','system-ui','sans-serif'] },
+          colors: {
+            brand: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a'
+            },
+            gold: {
+              400: '#c8a96b',
+              500: '#b9935a',
+              600: '#9f7b44'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body{
+      background:
+        radial-gradient(circle at top left, rgba(185,147,90,0.10), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(71,85,105,0.14), transparent 35%),
+        #0b1120;
+    }
+
+    .hero-glow{
+      background: linear-gradient(135deg, rgba(185,147,90,0.14), rgba(30,41,59,0.08));
+      filter: blur(60px);
+    }
+
+    .gradient-text{
+      background: linear-gradient(135deg,#ffffff,#d6dde8,#b9935a);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .card{
+      background: rgba(15,23,42,0.72);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      backdrop-filter: blur(14px);
+    }
+
+    .card-soft{
+      background: rgba(15,23,42,0.52);
+      border: 1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+      backdrop-filter: blur(10px);
+    }
+
+    .fade-in{
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .fade-in.visible{
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gold-line{
+      width: 72px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #b9935a, transparent);
+    }
+
+    .nav-link:hover{
+      color: #ffffff;
+    }
+  </style>
+</head>
+
+<body class="text-slate-100 font-sans antialiased">
+
+  <!-- NAV -->
+  <nav class="fixed top-0 w-full z-50 bg-brand-900/80 backdrop-blur-xl border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="#" class="text-lg font-semibold tracking-wide text-white">
+          <span class="text-gold-500">Aurevian</span> LLC
+        </a>
+
+        <div class="hidden sm:flex space-x-8 text-sm text-slate-400">
+          <a href="#about" class="nav-link transition">About</a>
+          <a href="#education" class="nav-link transition">Education</a>
+          <a href="#programs" class="nav-link transition">Programs</a>
+          <a href="#services" class="nav-link transition">Services</a>
+          <a href="#contact" class="nav-link transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+    <div class="absolute inset-0 pointer-events-none">
+      <div class="absolute top-[18%] left-[12%] w-[28rem] h-[28rem] rounded-full hero-glow"></div>
+      <div class="absolute bottom-[10%] right-[10%] w-[24rem] h-[24rem] rounded-full hero-glow"></div>
+    </div>
+
+    <div class="relative max-w-6xl mx-auto px-4 text-center">
+      <p class="text-sm font-medium text-gold-500 tracking-[0.24em] uppercase mb-6">
+        Blockchain Education & Digital Learning
+      </p>
+
+      <h1 class="text-5xl sm:text-7xl lg:text-8xl font-black leading-tight mb-8">
+        Professional Education
+        <span class="gradient-text block">For Digital Innovation</span>
+      </h1>
+
+      <p class="text-xl sm:text-2xl text-slate-300 max-w-3xl mx-auto mb-12 leading-relaxed">
+        Aurevian LLC develops structured educational programs, digital learning materials,
+        and research-based content designed to help students understand blockchain technology
+        and modern digital systems through clear and organized instruction.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
+        <div class="card rounded-2xl p-6">
+          <p class="text-3xl font-extrabold text-white">Education</p>
+          <p class="text-xs uppercase tracking-wider text-slate-400 mt-2">Structured Learning</p>
+        </div>
+
+        <div class="card rounded-2xl p-6">
+          <p class="text-3xl font-extrabold text-white">Programs</p>
+          <p class="text-xs uppercase tracking-wider text-slate-400 mt-2">Online Training</p>
+        </div>
+
+        <div class="card rounded-2xl p-6">
+          <p class="text-3xl font-extrabold text-white">Resources</p>
+          <p class="text-xs uppercase tracking-wider text-slate-400 mt-2">Educational Content</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 fade-in">
+      <div class="mb-10">
+        <p class="text-sm font-medium text-gold-500 tracking-[0.24em] uppercase mb-3">
+          01 / About
+        </p>
+        <div class="gold-line mb-6"></div>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-white mb-4">
+          A professional education-focused company
+        </h2>
+
+        <p class="text-slate-300 max-w-3xl text-lg">
+          Aurevian LLC is a digital education company focused on the development of structured
+          learning materials, online training programs, and educational resources related to
+          blockchain technology, digital systems, and modern online tools.
+        </p>
+
+        <p class="text-slate-400 max-w-3xl text-lg mt-6">
+          The company creates educational content, research-based materials, and practical learning
+          resources designed to simplify technical subjects and present them in a professional,
+          accessible, and organized format.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Learning Focus</h3>
+          <ul class="text-slate-300 text-sm space-y-2">
+            <li>• Blockchain technology education</li>
+            <li>• Digital learning materials</li>
+            <li>• Structured lesson modules</li>
+            <li>• Educational content development</li>
+          </ul>
+        </div>
+
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Teaching Approach</h3>
+          <ul class="text-slate-300 text-sm space-y-2">
+            <li>• Organized educational programs</li>
+            <li>• Step-by-step learning structures</li>
+            <li>• Online learning platforms</li>
+            <li>• Ongoing content improvement</li>
+          </ul>
+        </div>
+
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Educational Output</h3>
+          <ul class="text-slate-300 text-sm space-y-2">
+            <li>• Online lessons and workshops</li>
+            <li>• Educational videos and guides</li>
+            <li>• Research-based documents</li>
+            <li>• Digital study resources</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="py-24 fade-in">
+      <div class="mb-12">
+        <p class="text-sm font-medium text-gold-500 tracking-[0.24em] uppercase mb-3">
+          02 / Education
+        </p>
+        <div class="gold-line mb-6"></div>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-white mb-4">
+          Structured blockchain learning
+        </h2>
+
+        <p class="text-slate-300 max-w-3xl text-lg">
+          Educational programs are designed to make complex digital topics easier to understand
+          through clear explanations, structured modules, and organized materials for online learning.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card-soft rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-4">Core Areas</h3>
+          <ul class="text-slate-300 text-sm space-y-2">
+            <li>• Blockchain fundamentals</li>
+            <li>• Digital literacy and online tools</li>
+            <li>• Research and analysis methods</li>
+            <li>• Responsible use of digital systems</li>
+          </ul>
+        </div>
+
+        <div class="card-soft rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-4">Methodology</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Educational materials are developed using structured teaching frameworks, visual resources,
+            clear explanations, and repeatable learning systems that help students build long-term understanding.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section id="programs" class="py-24 fade-in">
+      <div class="mb-12">
+        <p class="text-sm font-medium text-gold-500 tracking-[0.24em] uppercase mb-3">
+          03 / Programs
+        </p>
+        <div class="gold-line mb-6"></div>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-white mb-4">
+          Online academy programs
+        </h2>
+
+        <p class="text-slate-300 max-w-3xl text-lg">
+          Students access organized educational programs through digital platforms that include
+          lessons, recorded materials, practical guides, and structured learning resources.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Digital Lessons</h3>
+          <p class="text-slate-300 text-sm">
+            Recorded and live educational sessions delivered online in a professional and structured format.
+          </p>
+        </div>
+
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Learning Platform</h3>
+          <p class="text-slate-300 text-sm">
+            Organized digital environment where students access lesson modules and educational resources.
+          </p>
+        </div>
+
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Study Resources</h3>
+          <p class="text-slate-300 text-sm">
+            Guides, educational notes, and structured documents created to support student learning.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 fade-in">
+      <div class="mb-10">
+        <p class="text-sm font-medium text-gold-500 tracking-[0.24em] uppercase mb-3">
+          04 / Services
+        </p>
+        <div class="gold-line mb-6"></div>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-white mb-4">
+          Professional Services
+        </h2>
+
+        <p class="text-slate-300 max-w-3xl text-lg">
+          Aurevian LLC provides education-focused digital services, including structured training,
+          educational content development, and research-based digital learning resources.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Online Education</h3>
+          <p class="text-slate-300 text-sm">
+            Structured digital training programs, lessons, and educational sessions.
+          </p>
+        </div>
+
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Educational Content</h3>
+          <p class="text-slate-300 text-sm">
+            Production of learning guides, lesson materials, research summaries, and educational media.
+          </p>
+        </div>
+
+        <div class="card rounded-2xl p-8">
+          <h3 class="text-lg font-semibold text-white mb-3">Learning Support</h3>
+          <p class="text-slate-300 text-sm">
+            Educational assistance related to program materials, structure, and digital resources.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 fade-in">
+      <div class="mb-10">
+        <p class="text-sm font-medium text-gold-500 tracking-[0.24em] uppercase mb-3">
+          05 / Contact
+        </p>
+        <div class="gold-line mb-6"></div>
+
+        <h2 class="text-4xl sm:text-5xl font-bold text-white mb-4">
+          Company information
+        </h2>
+      </div>
+
+      <div class="card rounded-2xl p-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div>
+            <p class="text-sm text-slate-400 mb-2">Entity</p>
+            <p class="text-lg font-semibold text-white">
+              Aurevian LLC
+            </p>
+
+            <p class="text-sm text-slate-400 mt-6 mb-2">Founder</p>
+            <p class="text-slate-300">
+              Laura Vidal Cervantes
+            </p>
+
+            <p class="text-sm text-slate-400 mt-6 mb-2">Address</p>
+            <p class="text-slate-300 leading-relaxed">
+              5830 E 2nd St, Ste 7000 #33038<br>
+              Casper, Wyoming 82609<br>
+              United States
+            </p>
+          </div>
+
+          <div>
+            <p class="text-sm text-slate-400 mb-2">Contact email</p>
+            <a
+              href="mailto:info@aurevianservices.com"
+              class="inline-block text-gold-500 hover:text-gold-400 font-medium text-lg transition"
+            >
+              info@aurevianservices.com
+            </a>
+
+            <p class="text-sm text-slate-400 mt-6 mb-2">Business model</p>
+            <p class="text-slate-300 leading-relaxed">
+              Remote education company focused on digital learning materials,
+              structured training, and educational content related to blockchain technology
+              and digital innovation.
+            </p>
+
+            <p class="text-xs text-slate-500 mt-4">
+              International remote operations
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section class="pb-24 fade-in">
+      <div class="card-soft rounded-2xl p-8">
+        <h3 class="text-lg font-semibold text-white mb-3">Disclaimer</h3>
+        <p class="text-slate-400 text-sm leading-relaxed">
+          Aurevian LLC provides educational content, digital learning materials, and structured training resources.
+          The company does not provide financial services, investment advice, brokerage services, or custody of client funds.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-slate-400 text-sm">
+        © 2026 <span class="text-gold-500 font-semibold">Aurevian LLC</span>
+      </p>
+
+      <p class="text-slate-500 text-xs mt-2 leading-relaxed">
+        5830 E 2nd St, Ste 7000 #33038, Casper, Wyoming 82609, United States
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll(".fade-in").forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
